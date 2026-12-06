@@ -1,0 +1,48 @@
+{
+  "wishlist": [
+    "udaipur-pichola"
+  ],
+  "savedTrips": [],
+  "recentScans": [
+    {
+      "id": "scan-1796551147374",
+      "detectedSceneTitle": "Detected alpine lake",
+      "topMatchId": "pangong-tso",
+      "topMatchName": "Pangong Tso",
+      "matchScore": 98,
+      "scannedAt": "2026-12-06T09:59:07.374Z"
+    },
+    {
+      "id": "scan-1796497382692",
+      "detectedSceneTitle": "Detected turquoise water",
+      "topMatchId": "pangong-tso",
+      "topMatchName": "Pangong Tso",
+      "matchScore": 98,
+      "scannedAt": "2026-12-05T19:03:02.692Z"
+    },
+    {
+      "id": "scan-1796496243248",
+      "detectedSceneTitle": "Detected turquoise water",
+      "topMatchId": "pangong-tso",
+      "topMatchName": "Pangong Tso",
+      "matchScore": 98,
+      "scannedAt": "2026-12-05T18:44:03.248Z"
+    },
+    {
+      "id": "scan-1796496041286",
+      "detectedSceneTitle": "Detected turquoise water",
+      "topMatchId": "pangong-tso",
+      "topMatchName": "Pangong Tso",
+      "matchScore": 98,
+      "scannedAt": "2026-12-05T18:40:41.286Z"
+    },
+    {
+      "id": "scan-1796495352566",
+      "detectedSceneTitle": "Scene matching \"turquoise alpine lake 3 idiots\"",
+      "topMatchId": "pangong-tso",
+      "topMatchName": "Pangong Tso",
+      "matchScore": 98,
+      "scannedAt": "2026-12-05T18:29:12.566Z"
+    }
+  ]
+}
